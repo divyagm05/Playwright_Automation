@@ -5,7 +5,7 @@ await page.locator("#country").selectOption('india');
 await page.waitForTimeout(5000);
 //check number of option drop down
 const options=await page.$$('#country option');
-console.log("Number of options:",options.length);
+console.log("Numbers:",options.length);
 
 //check presence of value in the dropdown
 const content =await page,locator('#country').textContent();
